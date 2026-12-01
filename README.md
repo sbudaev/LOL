@@ -2,7 +2,8 @@
 
 LUDDITES' OPEN LICENSE ("LOL")
 
-https://github.com/sbudaev/LOL/blob/main/LOL.md
+- https://codeberg.org/sbudaev/LOL.git
+- https://github.com/sbudaev/LOL/blob/main/LOL.md
 
 ## Highlights
 
